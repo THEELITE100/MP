@@ -24,10 +24,10 @@ const About = () => {
           
           <div className="mb-16 space-y-6 text-slate-300 font-light text-base md:text-lg leading-relaxed text-justify">
             <p>
-              I am a Aspiring AI/ML Engineer with practical experience in full stack development and applied machine learning. I have designed and developed scalable web applications, built high accuracy data extraction systems, and implemented machine learning and deep learning models for real world tasks.
+              I am a Software Engineer with hands-on experience in full-stack development, Generative AI, and applied machine learning. Skilled in building scalable web applications, developing LLM-powered systems, and designing intelligent document processing pipelines using computer vision and OCR.
             </p>
             <p>
-              I excel at backend optimization, algorithm design, and delivering data driven solutions, particularly in computer vision, document intelligence, and AI powered automation.
+              Experienced in integrating LLM APIs, automating data-driven workflows, and engineering robust backend architectures. Passionate about bridging AI research and modern software engineering to build high-performance, secure, and practical solutions that address real-world challenges.
             </p>
           </div>
 

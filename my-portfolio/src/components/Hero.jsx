@@ -28,7 +28,7 @@ const Hero = () => {
           transition={{ delay: 0.4, duration: 0.8 }}
           className="text-base md:text-lg lg:text-xl text-slate-400 font-light max-w-2xl mx-auto tracking-wide mb-12 leading-relaxed"
         >
-          Full Stack Developer & AI/ML Engineer
+          Full-Stack Developer | Generative AI & LLMs | Machine Learning
         </motion.p>
 
         <motion.div 

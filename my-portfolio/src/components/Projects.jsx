@@ -1,6 +1,16 @@
 import { motion } from 'framer-motion';
 
 const projectData = [
+  {
+    title: "AI Caregiver Assistant",
+    date: "Sept 2026 – Nov 2026",
+    tech: "Python • FastAPI • Next.js • FAISS • scikit-learn • SQLite • PostgreSQL • Pandas • Docker",
+    points: [
+      "Developed a full-stack AI-powered caregiver platform for managing patient medications, dosage schedules, appointments, lab results, and medical documents.",
+      "Built a FastAPI backend with patient-specific FAISS vector indexes, intelligent query routing, and document-based information retrieval.",
+      "Implemented deterministic medication and appointment alerts, interactive lab result visualizations, and secure document encryption.",
+    ]
+  },
   { 
     title: "Dr. Maya Reynolds, PsyD | Therapy Practice Website",
     date: "Sept 2026 – Oct 2026",
