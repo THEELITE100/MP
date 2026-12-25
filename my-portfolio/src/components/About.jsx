@@ -2,9 +2,10 @@ import { motion } from 'framer-motion';
 
 const skillCategories = [
   { title: "Languages", skills: ["Python", "C++", "Java", "JavaScript", "SQL"] },
-  { title: "Frameworks & Libraries", skills: ["PyTorch", "TensorFlow", "Keras", "Scikit-learn", "Pandas", "Numpy", "OpenCV", "Django", "React", "Hugging Face Transformers", "Streamlit", "TailWind CSS", "FastAPI"] },
+  { title: "Gen AI & LLMs", skills: ["LangChain", "LlamaIndex", "RAG", "Prompt Engineering", "Groq API", "Hugging Face Transformers", "LLM Integration", "TF-IDF", "FAISS"] },
+  { title: "Frameworks & Libraries", skills: ["Flask", "FastAPI", "Django", "React", "Next.js", "PyTorch", "TensorFlow", "Keras", "OpenCV", "Scikit-learn", "NumPy", "Pandas", "Streamlit", "Selenium"] },
   { title: "Tools & Platforms", skills: ["Git", "GitHub", "Docker", "Flask", "Vercel", "Terraform", "Jira", "MongoDB"] },
-  { title: "Core Research Areas", skills: ["Computer Vision", "Document Intelligence", "Pattern Recognition", "Deep Learning", "Natural Language Processing", "AI driven Automation"] }
+  { title: "Core Research Areas", skills: ["Generative AI", "Retrieval-Augmented Generation", "Computer Vision", "Document Intelligence", "Optical Character Recognition", "Deep Learning", "Natural Language Processing", "AI-driven Automation", "Intelligent Information Retrieval"] }
 ];
 
 const About = () => {
