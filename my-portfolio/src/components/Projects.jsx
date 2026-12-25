@@ -12,7 +12,7 @@ const projectData = [
     ]
   },
   { 
-    title: "Dr. Maya Reynolds, PsyD | Therapy Practice Website",
+    title: "Dr. Maya Reynolds, PsyD",
     date: "Sept 2026 – Oct 2026",
     tech: "Next.js 16 • React 19 • TypeScript • Tailwind CSS 4 • Lucide React",
     points: [
