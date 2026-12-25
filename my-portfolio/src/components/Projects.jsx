@@ -22,7 +22,7 @@ const projectData = [
     ] 
   },
   { 
-    title: "SecureID – IAM Authentication & Registration System",
+    title: "SecureID",
     date: "Aug 2026 – Sept 2026",
     tech: "React.js • Node.js • Express.js • MongoDB • JWT • bcrypt • Helmet.js",
     points: [
